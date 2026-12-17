@@ -165,7 +165,7 @@ Make sure you have installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/encrypted-password-manager.git
+git clone https://github.com/ajinkya029/encrypted-password-manager-mern.git
 
 cd encrypted-password-manager-mern
 ```
